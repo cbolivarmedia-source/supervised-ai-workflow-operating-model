@@ -1,0 +1,25 @@
+# Template Library
+
+Copy templates into a project evidence folder and preserve their headings. Every template states its purpose, timing, required fields, guidance, approval owner, and completion state. Replace bracketed instructional prompts with evidence; bracketed prompts are template syntax, not release gaps. The completed synthetic example shows their use.
+
+- [Project Intake](01-project-intake.md)
+- [Stakeholder and Workflow Discovery](02-workflow-discovery.md)
+- [Problem Statement](03-problem-statement.md)
+- [Prioritized Backlog](04-prioritized-backlog.md)
+- [Impact and Feasibility Assessment](05-impact-feasibility.md)
+- [Project Scope](06-project-scope.md)
+- [Source and Evidence Inventory](07-source-evidence-inventory.md)
+- [Risk and Autonomy Classification](08-risk-autonomy.md)
+- [Execution Brief](09-execution-brief.md)
+- [Acceptance Criteria](10-acceptance-criteria.md)
+- [AI and Model Output Evaluation](11-output-evaluation.md)
+- [Technical Validation Plan and Record](12-technical-validation.md)
+- [Status Report](13-status-report.md)
+- [Approval Gate](14-approval-gate.md)
+- [Change Request](15-change-request.md)
+- [Defect or Incident Record](16-defect-incident.md)
+- [Rollback Plan](17-rollback-plan.md)
+- [Handoff](18-handoff.md)
+- [Closeout Report](19-closeout-report.md)
+- [Contribution Attribution](20-contribution-attribution.md)
+- [Public-Safe Evidence Manifest](21-public-evidence-manifest.md)
